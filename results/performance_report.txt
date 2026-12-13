@@ -1,0 +1,35 @@
+Map 1
+status: Arrived
+seconds: 12.0000
+travel_m: 10.0000
+initial_m: 10.0000
+remaining_m: 0.0000
+detected: 3
+collisions: 0
+blocked_steps: 0
+planned_m: 10.0000
+efficiency_pct: 100.0000
+
+Map 2
+status: Arrived
+seconds: 20.8000
+travel_m: 12.2175
+initial_m: 10.0000
+remaining_m: 0.0000
+detected: 4
+collisions: 0
+blocked_steps: 0
+planned_m: 12.2175
+efficiency_pct: 81.8497
+
+Map 3
+status: Arrived
+seconds: 37.8000
+travel_m: 19.7782
+initial_m: 10.0000
+remaining_m: 0.0000
+detected: 9
+collisions: 0
+blocked_steps: 0
+planned_m: 19.7782
+efficiency_pct: 50.5608
