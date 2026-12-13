@@ -6,6 +6,10 @@ How can a two-wheel robot drive from (1, 4) to (11, 4) when the straight line cr
 
 ![Slalom final pose and range returns](results/map-3.png)
 
+## Simulation Demo
+
+![Autonomous Robot Navigation](slalom.gif)
+
 ## Run locally
 
 Use Python 3.11 or 3.12 with a desktop Matplotlib backend for playback. NumPy handles ray geometry, Matplotlib draws the simulation and Python's heapq and unittest handle search and testing. No hardware or services are required.
