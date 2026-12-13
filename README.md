@@ -88,4 +88,4 @@ This is a software-only 2D simulation. It assumes a known static map, perfect po
 
 [Chakali Naga Maddilety](https://github.com/ChakaliNagaMaddilety) · Electronics and Communication Engineering, SRM University AP · Class of 2027
 
-[MIT license](LICENSE) · [Demo and viva guide](INTERVIEW.md)
+[MIT License](LICENSE)
